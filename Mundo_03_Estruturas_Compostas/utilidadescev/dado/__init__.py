@@ -1,0 +1,26 @@
+def leiadinheiro(msg):
+    válido = False
+    while not válido:
+        entrada = str(input(msg)).replace(',', '.').strip()
+        if entrada.isalpha or entrada == '':
+            print (f'\033[0;31mERRO: \"{entrada}\" é um preço invalido!\033[m')
+        else:
+            válido = True
+            return float(entrada)
+
+
+def leiaInt (msg):
+    n = input(msg).strip()
+    while not n.isnumeric():
+        print('\033[0;31mERRO! O programa falhou, digite novamente!\033[m')
+        n = input(msg).strip()
+    return int(n)
+
+
+def leiaFloat(msg):
+    n = input(msg).strip()
+    while not n is float:
+        print('\033[0;31mERRO! O programa falhou, digite novamente!\033[m')
+        n = input(msg).strip()
+    return float(n)
+
